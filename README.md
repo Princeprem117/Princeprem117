@@ -31,4 +31,4 @@ and more!..
 
 ---
 
-⭐ *Looking for AI/ML internship opportunities — let's build something!*
+⭐ *Open to internships and entry-level roles in AI/ML and AI application development.*
