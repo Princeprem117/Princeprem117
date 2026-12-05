@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Prince Prem 👋
 
-<!--
-**Princeprem117/Princeprem117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student building real-world AI apps with RAG, LangChain & GenAI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I work with
+
+
+- **AI stuff:** LangChain, ChromaDB, RAG, API keys, Sentence Transformers
+- **Building with:** FastAPI, Streamlit
+- **Daily:** Python
+
+---
+
+## 🌟 Things I've built
+
+**🔍 [Research Insight Assistant](https://github.com/Princeprem117/research-insight-assistant)** — my biggest project so far. Chat with your research PDFs and get cited answers. Full RAG pipeline, three ways to use it (web UI, API, CLI), and it's actually deployed. Dockerized and live on Railway.
+
+**📚 [AI Knowledge Assistant](https://github.com/Princeprem117/ai-knowledge-assistant)** — RAG assistant that reads PDFs, DOCX, and TXT. Added cross-encoder reranking because plain retrieval wasn't cutting it.
+
+**💬 [Interactive AI Chatbot](https://github.com/Princeprem117/interactive-ai-chatbot)** — a terminal chatbot on Groq API. Simple, but it remembers your conversations. 
+
+and more!..
+
+---
+## 📬 Find me here
+
+[![Email](https://img.shields.io/badge/Email-princeprem295%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:princeprem295@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Prem-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/princeprem14)
+[![GitHub](https://img.shields.io/badge/GitHub-Princeprem117-black?style=flat-square&logo=github&logoColor=white)](https://github.com/Princeprem117)
+
+---
+
+⭐ *Looking for AI/ML internship opportunities — let's build something!*
