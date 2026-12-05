@@ -8,8 +8,7 @@ I'm a student building real-world AI apps with RAG, LangChain & GenAI.
 
 
 - **AI stuff:** LangChain, ChromaDB, RAG, API keys, Sentence Transformers
-- **Building with:** FastAPI, Streamlit
-- **Daily:** Python
+- **Building with:** FastAPI, Streamlit , Docker
 
 ---
 
