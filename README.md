@@ -18,7 +18,7 @@ I'm a student building real-world AI apps with RAG, LangChain & GenAI.
 
 **📚 [LangGraph RAG Agent](https://github.com/Princeprem117/langgraph-rag-agent)** — A conversational AI agent using LangGraph's stateful workflow for Retrieval-Augmented Generation (RAG) that answers questions over provided documents.
 
-**📚 [AI Knowledge Assistant](https://github.com/Princeprem117/ai-knowledge-assistant)** — RAG assistant that reads PDFs, DOCX, and TXT. Added cross-encoder reranking because plain retrieval wasn't cutting it.
+** [AI Knowledge Assistant](https://github.com/Princeprem117/ai-knowledge-assistant)** — RAG assistant that reads PDFs, DOCX, and TXT. Added cross-encoder reranking because plain retrieval wasn't cutting it.
 
 **💬 [Interactive AI Chatbot](https://github.com/Princeprem117/interactive-ai-chatbot)** — a terminal chatbot on Groq API. Simple, but it remembers your conversations. 
 
